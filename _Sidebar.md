@@ -1,4 +1,3 @@
-# Contents
 - [Home](https://github.com/matijakljajic/rzkuns/wiki)
 - [Course Blueprint](https://github.com/matijakljajic/rzkuns/wiki/Course-Blueprint)
 - [Recommended Development Order](https://github.com/matijakljajic/rzkuns/wiki/Recommended-Development-Order)
