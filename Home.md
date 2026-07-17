@@ -42,14 +42,13 @@ So the right way to use this wiki is:
 
 ## Recommended reading order
 
-1. [Course Blueprint](Course-Blueprint.md)
-2. [Recommended Development Order](Recommended-Development-Order.md)
-3. [Service Split And Data Ownership](Service-Split-And-Data-Ownership.md)
-4. [Request Flow Patterns](Request-Flow-Patterns.md)
-5. [Gateway Security And Ownership](Gateway-Security-And-Ownership.md)
-6. [Feign Resilience And Error Handling](Feign-Resilience-And-Error-Handling.md)
-7. [Running And Demoing The System](Running-And-Demoing-The-System.md)
-8. [Using This Repository As A Template](Using-This-Repository-As-A-Template.md)
+1. [Course Blueprint](https://github.com/matijakljajic/rzkuns/wiki)
+2. [Recommended Development Order](https://github.com/matijakljajic/rzkuns/wiki/Recommended-Development-Order)
+3. [Service Split And Data Ownership](https://github.com/matijakljajic/rzkuns/wiki/Service-Split-And-Data-Ownership)
+4. [Request Flow Patterns](https://github.com/matijakljajic/rzkuns/wiki/Request-Flow-Patterns)
+5. [Gateway Security And Ownership](https://github.com/matijakljajic/rzkuns/wiki/Gateway-Security-And-Ownership)
+6. [Feign Resilience And Error Handling](https://github.com/matijakljajic/rzkuns/wiki/Feign-Resilience-And-Error-Handling)
+7. [Using This Repository As A Template](https://github.com/matijakljajic/rzkuns/wiki/This-Repository-As-A-Template)
 
 ## The central lesson
 
